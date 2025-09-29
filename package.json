@@ -1,0 +1,32 @@
+{
+  "name": "isf-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ISF Strapi Backend API",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.24.1",
+    "@strapi/plugin-users-permissions": "5.24.1",
+    "@strapi/strapi": "5.24.1",
+    "better-sqlite3": "11.3.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "746b7980-5445-4890-8b03-1a3549e56be4",
+    "installId": "b19d6a975ddfb5126b6114849e9b3c1007912e98c2b38c4b3e3c96538fb40cdf"
+  }
+}
